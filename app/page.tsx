@@ -4,6 +4,7 @@ import { BrandsStrip } from "@/components/sections/brands-strip";
 import { ServicesIntro } from "@/components/sections/services-intro";
 import { ServicesGrid } from "@/components/sections/services-grid";
 import { PartsProducts } from "@/components/sections/parts-products";
+import { QualityPolicy } from "@/components/sections/quality-policy";
 
 export default function Home() {
   return (
@@ -16,6 +17,7 @@ export default function Home() {
         <ServicesGrid />
       </section>
       <PartsProducts />
+      <QualityPolicy />
     </>
   );
 }
