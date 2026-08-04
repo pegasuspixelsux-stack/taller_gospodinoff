@@ -2,6 +2,8 @@ import { Hero } from "@/components/sections/hero";
 import { QuickActions } from "@/components/sections/quick-actions";
 import { BrandsStrip } from "@/components/sections/brands-strip";
 import { ServicesIntro } from "@/components/sections/services-intro";
+import { ServicesGrid } from "@/components/sections/services-grid";
+import { PartsProducts } from "@/components/sections/parts-products";
 
 export default function Home() {
   return (
@@ -11,7 +13,9 @@ export default function Home() {
       <BrandsStrip />
       <section id="servicios" className="mx-auto max-w-6xl">
         <ServicesIntro />
+        <ServicesGrid />
       </section>
+      <PartsProducts />
     </>
   );
 }
