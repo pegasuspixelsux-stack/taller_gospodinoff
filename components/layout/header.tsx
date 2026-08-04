@@ -31,7 +31,7 @@ export function Header() {
           {BUSINESS.name}
         </a>
 
-        <nav className="hidden items-center gap-8 md:flex">
+        <nav className="hidden items-center gap-8 lg:flex">
           {NAV_LINKS.map((link) => (
             <a
               key={link.href}
@@ -45,7 +45,7 @@ export function Header() {
 
         <a
           href={BUSINESS.phoneHref}
-          className="hidden rounded-full bg-steel px-5 py-2 text-sm font-semibold text-white transition-colors hover:bg-steel-dark md:inline-flex"
+          className="hidden rounded-full bg-steel px-5 py-2 text-sm font-semibold text-white transition-colors hover:bg-steel-dark lg:inline-flex"
         >
           {BUSINESS.phone}
         </a>
@@ -55,7 +55,7 @@ export function Header() {
           aria-expanded={isMenuOpen}
           aria-controls="mobile-nav"
           onClick={() => setIsMenuOpen((open) => !open)}
-          className="inline-flex h-10 w-10 items-center justify-center rounded-md text-ink md:hidden"
+          className="inline-flex h-10 w-10 items-center justify-center rounded-md text-ink lg:hidden"
         >
           <span className="sr-only">{isMenuOpen ? "Cerrar menú" : "Abrir menú"}</span>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} className="h-6 w-6">
@@ -71,7 +71,7 @@ export function Header() {
       {isMenuOpen ? (
         <nav
           id="mobile-nav"
-          className="absolute inset-x-0 top-[var(--header-h)] flex flex-col gap-1 border-b border-line bg-paper px-4 pb-4 md:hidden"
+          className="absolute inset-x-0 top-[var(--header-h)] flex flex-col gap-1 border-b border-line bg-paper px-4 pb-4 lg:hidden"
         >
           {NAV_LINKS.map((link) => (
             <a

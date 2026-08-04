@@ -27,7 +27,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="es"
       className={`${archivo.variable} ${inter.variable} h-full antialiased`}
     >
-      <body className="flex min-h-full flex-col bg-paper pb-16 font-sans text-ink md:pb-0">
+      <body className="flex min-h-full flex-col bg-paper pb-16 font-sans text-ink lg:pb-0">
         <Header />
         <main className="flex-1">{children}</main>
         <Footer />

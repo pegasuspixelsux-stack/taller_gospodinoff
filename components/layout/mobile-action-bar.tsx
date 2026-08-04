@@ -4,7 +4,7 @@ export function MobileActionBar() {
   return (
     <nav
       aria-label="Acciones rápidas"
-      className="fixed inset-x-0 bottom-0 z-40 flex border-t border-line bg-surface shadow-[0_-4px_12px_rgba(0,0,0,0.08)] md:hidden"
+      className="fixed inset-x-0 bottom-0 z-40 flex border-t border-line bg-surface shadow-[0_-4px_12px_rgba(0,0,0,0.08)] lg:hidden"
     >
       {QUICK_ACTIONS.map((action) => (
         <a
