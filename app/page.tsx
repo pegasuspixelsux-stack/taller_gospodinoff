@@ -5,6 +5,8 @@ import { ServicesIntro } from "@/components/sections/services-intro";
 import { ServicesGrid } from "@/components/sections/services-grid";
 import { PartsProducts } from "@/components/sections/parts-products";
 import { QualityPolicy } from "@/components/sections/quality-policy";
+import { TrustStats } from "@/components/sections/trust-stats";
+import { About } from "@/components/sections/about";
 
 export default function Home() {
   return (
@@ -18,6 +20,8 @@ export default function Home() {
       </section>
       <PartsProducts />
       <QualityPolicy />
+      <TrustStats />
+      <About />
     </>
   );
 }
