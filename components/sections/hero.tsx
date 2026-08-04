@@ -1,15 +1,18 @@
+import Image from "next/image";
 import { BUSINESS } from "@/lib/business";
 import { Button } from "@/components/ui/button";
-import { ImagePlaceholder } from "@/components/ui/image-placeholder";
 
 export function Hero() {
   return (
     <section className="relative overflow-hidden bg-ink text-white">
-      <ImagePlaceholder
-        label="Placeholder: fachada del taller"
+      <Image
+        src="/images/hero-fachada.jpg"
+        alt="Fachada del taller Gospodinoff, mecánica integral multimarcas"
         fill
-        className="z-0 border-0 bg-ink text-white/25"
+        priority
+        className="object-cover"
       />
+      <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/75 to-ink/40" />
       <div className="relative z-10 mx-auto flex max-w-6xl flex-col gap-6 px-4 py-24 sm:px-6 lg:px-8 lg:py-32">
         <p className="text-sm font-semibold uppercase tracking-[0.25em] text-steel-tint">
           {BUSINESS.tagline} · {BUSINESS.yearsExperience}+ años en Maldonado
