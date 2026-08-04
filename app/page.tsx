@@ -7,6 +7,7 @@ import { PartsProducts } from "@/components/sections/parts-products";
 import { QualityPolicy } from "@/components/sections/quality-policy";
 import { TrustStats } from "@/components/sections/trust-stats";
 import { About } from "@/components/sections/about";
+import { Contact } from "@/components/sections/contact";
 
 export default function Home() {
   return (
@@ -22,6 +23,7 @@ export default function Home() {
       <QualityPolicy />
       <TrustStats />
       <About />
+      <Contact />
     </>
   );
 }
