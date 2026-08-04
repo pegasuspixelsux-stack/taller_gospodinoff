@@ -1,5 +1,8 @@
 import type { Metadata } from "next";
 import { Archivo, Inter } from "next/font/google";
+import { Header } from "@/components/layout/header";
+import { Footer } from "@/components/layout/footer";
+import { MobileActionBar } from "@/components/layout/mobile-action-bar";
 import "./globals.css";
 
 const archivo = Archivo({
@@ -25,7 +28,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${archivo.variable} ${inter.variable} h-full antialiased`}
     >
       <body className="flex min-h-full flex-col bg-paper pb-16 font-sans text-ink md:pb-0">
-        {children}
+        <Header />
+        <main className="flex-1">{children}</main>
+        <Footer />
+        <MobileActionBar />
       </body>
     </html>
   );
