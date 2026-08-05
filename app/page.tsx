@@ -7,7 +7,6 @@ import { ServicesIntro } from "@/components/sections/services-intro";
 import { PhotoBanner } from "@/components/sections/photo-banner";
 import { PartsProducts } from "@/components/sections/parts-products";
 import { QualityPolicy } from "@/components/sections/quality-policy";
-import { TrustStats } from "@/components/sections/trust-stats";
 import { About } from "@/components/sections/about";
 import { CtaBanner } from "@/components/sections/cta-banner";
 import { CtaBannerBeach } from "@/components/sections/cta-banner-beach";
@@ -27,7 +26,6 @@ export default function Home() {
       <PartsProducts />
       <QualityPolicy />
       <BrandsStrip />
-      <TrustStats />
       <About />
       <CtaBanner />
       <CtaBannerBeach />
