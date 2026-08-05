@@ -10,6 +10,7 @@ import { QualityPolicy } from "@/components/sections/quality-policy";
 import { TrustStats } from "@/components/sections/trust-stats";
 import { About } from "@/components/sections/about";
 import { CtaBanner } from "@/components/sections/cta-banner";
+import { CtaBannerBeach } from "@/components/sections/cta-banner-beach";
 import { Contact } from "@/components/sections/contact";
 
 export default function Home() {
@@ -29,6 +30,7 @@ export default function Home() {
       <TrustStats />
       <About />
       <CtaBanner />
+      <CtaBannerBeach />
       <Contact />
     </>
   );
