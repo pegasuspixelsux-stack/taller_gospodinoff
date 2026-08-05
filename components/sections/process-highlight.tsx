@@ -11,14 +11,6 @@ const QUALITY_PILLARS = [
     text: "Utilización exclusiva de repuestos y accesorios originales respaldados por garantía, junto a mano de obra altamente especializada.",
   },
   {
-    label: "Mejora Continua",
-    text: "Identificación e implementación constante de acciones para optimizar la gestión del taller.",
-  },
-  {
-    label: "Talento Humano",
-    text: "Fomento de un ambiente de trabajo basado en el respeto, la confianza y la capacitación permanente del equipo.",
-  },
-  {
     label: "Estándares de Marca",
     text: "Estricto apego a la imagen y los estándares de calidad definidos por los fabricantes.",
   },
