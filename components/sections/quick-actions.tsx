@@ -2,7 +2,7 @@ import { QUICK_ACTIONS } from "@/lib/business";
 
 export function QuickActions() {
   return (
-    <section className="border-b border-line bg-charcoal text-white">
+    <section className="hidden border-b border-line bg-charcoal text-white lg:block">
       <div className="mx-auto grid max-w-6xl divide-y divide-white/10 sm:grid-cols-3 sm:divide-x sm:divide-y-0">
         {QUICK_ACTIONS.map((action) => (
           <a

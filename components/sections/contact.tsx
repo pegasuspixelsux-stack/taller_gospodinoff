@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState, type ChangeEvent } from "react";
+import { useMemo, useState, type ChangeEvent, type FormEvent } from "react";
 import { BUSINESS } from "@/lib/business";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { ImagePlaceholder } from "@/components/ui/image-placeholder";
@@ -38,8 +38,13 @@ function buildMailtoHref(values: FormValues): string {
     `Email: ${values.email}`,
     values.phone ? `Teléfono: ${values.phone}` : null,
   ].filter((line): line is string => line !== null);
-  const params = new URLSearchParams({ subject, body: bodyLines.join("\n") });
-  return `mailto:${BUSINESS.email}?${params.toString()}`;
+  // mailto: query components are RFC 3986/6068 URIs, where "+" is a literal
+  // plus sign, not a space — URLSearchParams' form-encoding (which turns
+  // spaces into "+") garbles the subject/body in several desktop mail
+  // clients. encodeURIComponent encodes spaces as %20, which is correct here.
+  const subjectParam = encodeURIComponent(subject);
+  const bodyParam = encodeURIComponent(bodyLines.join("\n"));
+  return `mailto:${BUSINESS.email}?subject=${subjectParam}&body=${bodyParam}`;
 }
 
 const INITIAL_VALUES: FormValues = { name: "", email: "", phone: "", message: "" };
@@ -65,6 +70,17 @@ export function Contact() {
     setTouched({ name: true, email: true, phone: true, message: true });
   }
 
+  function handleSubmit(event: FormEvent<HTMLFormElement>) {
+    // Native submission has nowhere to go (no backend) — always prevent it.
+    // This also covers pressing Enter in a field, which wouldn't otherwise
+    // trigger the Button's own onClick.
+    event.preventDefault();
+    markAllTouched();
+    if (isValid) {
+      window.location.href = buildMailtoHref(values);
+    }
+  }
+
   return (
     <section id="contacto" className="bg-paper">
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-16 sm:px-6 lg:grid-cols-2 lg:gap-16 lg:px-8 lg:py-24">
@@ -75,7 +91,7 @@ export function Contact() {
             description="Respondemos por teléfono, email o en el taller. Contanos qué necesita tu auto."
           />
 
-          <form className="flex flex-col gap-4" noValidate>
+          <form className="flex flex-col gap-4" noValidate onSubmit={handleSubmit}>
             <div className="flex flex-col gap-1">
               <label htmlFor="contact-name" className="text-sm font-medium text-ink">
                 Nombre

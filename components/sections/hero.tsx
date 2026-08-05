@@ -6,19 +6,19 @@ export function Hero() {
   return (
     <section className="relative overflow-hidden bg-ink text-white">
       <Image
-        src="/images/hero-fachada.jpg"
+        src="/images/hero-fachada.png"
         alt="Fachada del taller Gospodinoff, mecánica integral multimarcas"
         fill
         priority
         className="object-cover"
       />
-      <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/75 to-ink/40" />
+      <div className="absolute inset-0 bg-gradient-to-t from-ink/90 via-ink/60 to-ink/30" />
       <div className="relative z-10 mx-auto flex max-w-6xl flex-col gap-6 px-4 py-24 sm:px-6 lg:px-8 lg:py-32">
         <p className="text-sm font-semibold uppercase tracking-[0.25em] text-steel-tint">
           {BUSINESS.tagline} · {BUSINESS.yearsExperience}+ años en Maldonado
         </p>
-        <h1 className="max-w-3xl font-display text-4xl font-bold uppercase leading-[1.05] sm:text-5xl lg:text-6xl">
-          {BUSINESS.name} — servicio multimarcas de confianza
+        <h1 className="ml-auto max-w-3xl text-right font-display text-3xl font-bold uppercase leading-[1.05] sm:text-4xl lg:text-5xl">
+          Servicio multimarcas de confianza
         </h1>
         <p className="max-w-xl text-base text-white/80 sm:text-lg">
           {BUSINESS.statusLine.join(" · ")}
