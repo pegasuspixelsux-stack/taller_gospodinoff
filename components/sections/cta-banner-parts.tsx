@@ -11,17 +11,24 @@ export function CtaBannerParts() {
         fill
         className="object-cover object-center"
       />
-      <div className="absolute inset-0 z-10 bg-gradient-to-r from-ink via-ink/70 to-transparent" />
+      <div className="absolute inset-0 z-10 bg-gradient-to-l from-ink via-ink/70 to-transparent" />
       <div className="relative z-20 mx-auto w-full max-w-[1440px] px-4 py-20 sm:px-6 lg:px-8 lg:py-28">
-        <div className="mr-auto flex max-w-xl flex-col gap-4 text-left">
+        <div className="ml-auto flex max-w-xl flex-col gap-4 text-right">
+          <span className="text-sm font-semibold uppercase tracking-[0.2em] text-steel-tint">
+            Repuestos y productos
+          </span>
           <h2 className="font-display text-3xl font-black uppercase leading-[1.05] sm:text-4xl">
-            Reservá tu turno hoy
+            Piezas originales y tecnología alemana BlueChem
           </h2>
           <p className="text-sm text-white/80 sm:text-base">
-            Contactanos por teléfono o email y coordinamos el mejor horario para tu vehículo, con
-            la garantía de un servicio oficial y multimarca.
+            Usamos repuestos y accesorios originales, junto a productos BlueChem de tecnología
+            alemana para proteger el motor y recuperar potencia.
           </p>
-          <div className="flex justify-start">
+          <p className="text-sm text-white/80 sm:text-base">
+            Cada intervención respeta los estándares del fabricante, sin resignar la
+            flexibilidad de un taller multimarcas.
+          </p>
+          <div className="flex justify-end">
             <Button href={BUSINESS.phoneHref} variant="primary">
               Consúltenos
             </Button>
