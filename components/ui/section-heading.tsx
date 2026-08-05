@@ -32,7 +32,7 @@ export function SectionHeading({
         </span>
       ) : null}
       <h2
-        className={`font-display text-3xl font-bold uppercase leading-tight sm:text-4xl ${styles.title}`}
+        className={`font-display text-3xl font-black uppercase leading-[1.05] sm:text-4xl lg:text-5xl ${styles.title}`}
       >
         {title}
       </h2>
