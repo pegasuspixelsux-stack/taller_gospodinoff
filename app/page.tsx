@@ -1,5 +1,4 @@
 import { Hero } from "@/components/sections/hero";
-import { About } from "@/components/sections/about";
 import { CtaBanner } from "@/components/sections/cta-banner";
 import { CtaBannerBeach } from "@/components/sections/cta-banner-beach";
 import { CtaBannerParts } from "@/components/sections/cta-banner-parts";
@@ -11,7 +10,6 @@ export default function Home() {
   return (
     <>
       <Hero />
-      <About />
       <CtaBanner />
       <CtaBannerBeach />
       <CtaBannerParts />
