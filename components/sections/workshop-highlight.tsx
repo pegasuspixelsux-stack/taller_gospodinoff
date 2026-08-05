@@ -29,7 +29,7 @@ export function WorkshopHighlight() {
           />
         </div>
         <div className="flex flex-col gap-8 py-16 pr-4 pl-4 sm:pr-6 sm:pl-6 lg:py-24 lg:pl-8 lg:pr-[max(2rem,calc((100vw-1440px)/2))]">
-          <SectionHeading eyebrow="Quiénes somos" title="Acerca de Nosotros" />
+          <SectionHeading title="Acerca de Nosotros" />
           <div className="flex flex-col gap-6">
             {ABOUT_POINTS.map((point) => (
               <div key={point.label} className="flex flex-col gap-1">
