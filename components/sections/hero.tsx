@@ -12,7 +12,7 @@ export function Hero() {
         priority
         className="object-cover"
       />
-      <div className="absolute inset-0 bg-gradient-to-b from-red-900 via-transparent to-transparent" />
+      <div className="absolute inset-0 bg-gradient-to-b from-red-900 via-red-900/25 to-red-900/75" />
       <div className="relative z-10 mx-auto flex max-w-[1440px] flex-col gap-6 px-4 py-24 sm:px-6 lg:px-8 lg:py-32">
         <p className="text-sm font-semibold uppercase tracking-[0.25em] text-steel-tint">
           {BUSINESS.tagline} · {BUSINESS.yearsExperience}+ años en Maldonado
