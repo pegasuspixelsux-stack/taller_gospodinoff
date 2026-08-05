@@ -28,7 +28,7 @@ export function Header() {
   return (
     <header
       className={`fixed inset-x-0 top-0 z-50 h-[var(--header-h)] border-b transition-colors duration-200 ${
-        solid ? "border-line bg-paper/95 backdrop-blur" : "border-transparent bg-transparent"
+        solid ? "border-line bg-white backdrop-blur" : "border-transparent bg-transparent"
       }`}
     >
       <div className="mx-auto flex h-full max-w-6xl items-center justify-between px-4 sm:px-6 lg:px-8">
@@ -85,7 +85,7 @@ export function Header() {
       {isMenuOpen ? (
         <nav
           id="mobile-nav"
-          className="absolute inset-x-0 top-[var(--header-h)] flex flex-col gap-1 border-b border-line bg-paper px-4 pb-4 lg:hidden"
+          className="absolute inset-x-0 top-[var(--header-h)] flex flex-col gap-1 border-b border-line bg-white px-4 pb-4 lg:hidden"
         >
           {NAV_LINKS.map((link) => (
             <a
