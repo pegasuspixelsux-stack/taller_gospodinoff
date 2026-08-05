@@ -1,5 +1,4 @@
 import { Hero } from "@/components/sections/hero";
-import { TeamHighlight } from "@/components/sections/team-highlight";
 import { BrandsStrip } from "@/components/sections/brands-strip";
 import { ServicesIntro } from "@/components/sections/services-intro";
 import { PhotoBanner } from "@/components/sections/photo-banner";
@@ -15,7 +14,6 @@ export default function Home() {
   return (
     <>
       <Hero />
-      <TeamHighlight />
       <section id="servicios">
         <ServicesIntro />
       </section>
