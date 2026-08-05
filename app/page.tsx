@@ -9,6 +9,7 @@ import { PartsProducts } from "@/components/sections/parts-products";
 import { QualityPolicy } from "@/components/sections/quality-policy";
 import { TrustStats } from "@/components/sections/trust-stats";
 import { About } from "@/components/sections/about";
+import { CtaBanner } from "@/components/sections/cta-banner";
 import { Contact } from "@/components/sections/contact";
 
 export default function Home() {
@@ -27,6 +28,7 @@ export default function Home() {
       <BrandsStrip />
       <TrustStats />
       <About />
+      <CtaBanner />
       <Contact />
     </>
   );
