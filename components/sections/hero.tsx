@@ -14,9 +14,6 @@ export function Hero() {
       />
       <div className="absolute inset-0 bg-gradient-to-b from-red-900 via-red-900/25 to-red-900/75" />
       <div className="relative z-10 mx-auto flex max-w-[1440px] flex-col gap-6 px-4 py-24 sm:px-6 lg:px-8 lg:py-32">
-        <p className="text-sm font-semibold uppercase tracking-[0.25em] text-steel-tint">
-          {BUSINESS.tagline} · {BUSINESS.yearsExperience}+ años en Maldonado
-        </p>
         <h1 className="ml-auto max-w-3xl text-right font-display text-3xl font-bold uppercase leading-[1.05] sm:text-4xl lg:text-5xl">
           Servicio multimarcas
           <br />
@@ -27,7 +24,7 @@ export function Hero() {
         </p>
         <div className="flex flex-wrap gap-4">
           <Button href={BUSINESS.phoneHref} variant="primary">
-            Llamar al taller
+            Consúltenos
           </Button>
           <Button href="#servicios" variant="outline-light">
             Ver servicios
