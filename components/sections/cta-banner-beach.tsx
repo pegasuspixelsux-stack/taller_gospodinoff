@@ -11,7 +11,7 @@ export function CtaBannerBeach() {
         fill
         className="object-cover object-center"
       />
-      <div className="absolute inset-0 z-10 bg-gradient-to-l from-ink via-ink/70 to-transparent" />
+      <div className="absolute inset-0 z-10 bg-gradient-to-l from-black to-transparent" />
       <div className="relative z-20 mx-auto w-full max-w-[1440px] px-4 py-20 sm:px-6 lg:px-8 lg:py-28">
         <div className="ml-auto flex max-w-xl flex-col gap-4 text-right">
           <h2 className="font-display text-3xl font-black uppercase leading-[1.05] sm:text-4xl">
