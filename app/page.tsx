@@ -4,7 +4,6 @@ import { TeamHighlight } from "@/components/sections/team-highlight";
 import { ProcessHighlight } from "@/components/sections/process-highlight";
 import { BrandsStrip } from "@/components/sections/brands-strip";
 import { ServicesIntro } from "@/components/sections/services-intro";
-import { ServicesGrid } from "@/components/sections/services-grid";
 import { PartsProducts } from "@/components/sections/parts-products";
 import { QualityPolicy } from "@/components/sections/quality-policy";
 import { TrustStats } from "@/components/sections/trust-stats";
@@ -21,7 +20,6 @@ export default function Home() {
       <ProcessHighlight />
       <section id="servicios">
         <ServicesIntro />
-        <ServicesGrid />
       </section>
       <PartsProducts />
       <QualityPolicy />
