@@ -16,7 +16,10 @@ const FEATURED_PRODUCTS = [
 
 export function CtaBanner() {
   return (
-    <section className="relative flex min-h-[80vh] items-center overflow-hidden bg-ink text-white">
+    <section
+      id="servicios"
+      className="relative flex min-h-[80vh] items-center overflow-hidden bg-ink text-white"
+    >
       <Image
         src="/images/c3-right.png"
         alt="Vehículo en la calle bajo la lluvia"

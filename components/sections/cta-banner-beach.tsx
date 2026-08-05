@@ -4,7 +4,10 @@ import { Button } from "@/components/ui/button";
 
 export function CtaBannerBeach() {
   return (
-    <section className="relative flex min-h-[80vh] items-center overflow-hidden bg-ink text-white">
+    <section
+      id="trayectoria"
+      className="relative flex min-h-[80vh] items-center overflow-hidden bg-ink text-white"
+    >
       <Image
         src="/images/beach_c3.png"
         alt="Vehículo en la costa de Punta del Este"

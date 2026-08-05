@@ -4,7 +4,10 @@ import { Button } from "@/components/ui/button";
 
 export function CtaBannerParts() {
   return (
-    <section className="relative flex min-h-[80vh] items-center overflow-hidden bg-ink text-white">
+    <section
+      id="repuestos"
+      className="relative flex min-h-[80vh] items-center overflow-hidden bg-ink text-white"
+    >
       <Image
         src="/images/parts_section.png"
         alt="Depósito de repuestos del taller"

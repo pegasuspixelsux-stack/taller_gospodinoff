@@ -22,11 +22,12 @@ export type NavLink = {
 };
 
 export const NAV_LINKS: NavLink[] = [
+  { label: "Trayectoria", href: "#trayectoria" },
   { label: "Servicios", href: "#servicios" },
-  { label: "Diagnóstico", href: "#diagnostico" },
-  { label: "Sintonización", href: "#sintonizacion" },
-  { label: "Autolavado", href: "#autolavado" },
+  { label: "Repuestos", href: "#repuestos" },
   { label: "Nosotros", href: "#nosotros" },
+  { label: "Misión y Visión", href: "#mision" },
+  { label: "BAIC", href: "#baic" },
   { label: "Contacto", href: "#contacto" },
 ];
 

@@ -2,7 +2,10 @@ import Image from "next/image";
 
 export function CtaBannerBaic() {
   return (
-    <section className="relative flex min-h-[80vh] items-center overflow-hidden bg-ink text-white">
+    <section
+      id="baic"
+      className="relative flex min-h-[80vh] items-center overflow-hidden bg-ink text-white"
+    >
       <Image
         src="/images/baic_siver.png"
         alt="BAIC en un camino de tierra en el campo"

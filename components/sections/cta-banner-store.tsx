@@ -2,7 +2,10 @@ import Image from "next/image";
 
 export function CtaBannerStore() {
   return (
-    <section className="relative flex min-h-[80vh] items-center overflow-hidden bg-ink text-white">
+    <section
+      id="mision"
+      className="relative flex min-h-[80vh] items-center overflow-hidden bg-ink text-white"
+    >
       <Image
         src="/images/store.png"
         alt="Showroom del taller con vehículo en exhibición"

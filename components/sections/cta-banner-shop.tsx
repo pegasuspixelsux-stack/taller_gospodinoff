@@ -17,7 +17,10 @@ const ABOUT_POINTS = [
 
 export function CtaBannerShop() {
   return (
-    <section className="relative flex min-h-[80vh] items-center overflow-hidden bg-ink text-white">
+    <section
+      id="nosotros"
+      className="relative flex min-h-[80vh] items-center overflow-hidden bg-ink text-white"
+    >
       <Image
         src="/images/shop-section.png"
         alt="Vista general del taller con vehículos en elevadores"

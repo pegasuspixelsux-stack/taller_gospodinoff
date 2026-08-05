@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Image from "next/image";
 import { BUSINESS, NAV_LINKS } from "@/lib/business";
 
 export function Header() {
@@ -27,8 +28,14 @@ export function Header() {
       }`}
     >
       <div className="mx-auto flex h-full max-w-[1440px] items-center justify-between px-4 sm:px-6 lg:px-8">
-        <a href="#" className="font-display text-lg font-bold uppercase tracking-wide text-ink">
-          {BUSINESS.name}
+        <a href="#" className="relative block h-10 w-40">
+          <Image
+            src="/images/logo_gospodinoff.png"
+            alt={BUSINESS.name}
+            fill
+            className="object-contain object-left"
+            priority
+          />
         </a>
 
         <nav className="hidden items-center gap-8 lg:flex">
