@@ -25,7 +25,7 @@ export function WorkshopHighlight() {
             src="/images/showroom.jpg"
             alt="Exhibidor de lubricantes y repuestos en el showroom del taller"
             fill
-            className="object-cover"
+            className="object-cover object-center"
           />
         </div>
         <div className="flex flex-col gap-8 py-16 pr-4 pl-4 sm:pr-6 sm:pl-6 lg:py-24 lg:pl-8 lg:pr-[max(2rem,calc((100vw-1440px)/2))]">

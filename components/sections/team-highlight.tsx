@@ -34,7 +34,7 @@ export function TeamHighlight() {
             src="/images/taller.jpg"
             alt="Bahías de trabajo del taller con vehículos en elevadores"
             fill
-            className="object-cover"
+            className="object-cover object-center"
           />
         </div>
       </div>

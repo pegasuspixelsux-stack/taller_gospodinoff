@@ -33,7 +33,7 @@ export function ProcessHighlight() {
             src="/images/parts.jpg"
             alt="Depósito de repuestos organizado por filas"
             fill
-            className="object-cover"
+            className="object-cover object-center"
           />
         </div>
         <div className="flex flex-col gap-8 py-16 pr-4 pl-4 sm:pr-6 sm:pl-6 lg:py-24 lg:pl-8 lg:pr-[max(2rem,calc((100vw-1440px)/2))]">
