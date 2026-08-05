@@ -22,8 +22,9 @@ export function Hero() {
           en Punta del Este.
         </h1>
         <p className="max-w-[1440px] text-base text-white/80 sm:text-lg">
-          Servicio Oficial Citroën y Especialistas Multimarca en Punta del Este. Más de 25 años de
-          trayectoria manteniendo tu vehículo en óptimas condiciones.
+          Servicio Oficial Citroën y Especialistas Multimarca en Punta del Este.
+          <br />
+          Más de 25 años de trayectoria manteniendo tu vehículo en óptimas condiciones.
         </p>
         <div className="flex flex-wrap gap-4">
           <Button href={BUSINESS.phoneHref} variant="primary">
