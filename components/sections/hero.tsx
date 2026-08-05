@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button";
 
 export function Hero() {
   return (
-    <section className="relative flex min-h-[95vh] items-center overflow-hidden bg-ink text-white">
+    <section className="relative flex min-h-[90vh] items-center overflow-hidden bg-ink text-white">
       <Image
         src="/images/hero-fachada.png"
         alt="Fachada del taller Gospodinoff, mecánica integral multimarcas"
