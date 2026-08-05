@@ -1,7 +1,4 @@
 import { Hero } from "@/components/sections/hero";
-import { BrandsStrip } from "@/components/sections/brands-strip";
-import { ServicesIntro } from "@/components/sections/services-intro";
-import { PhotoBanner } from "@/components/sections/photo-banner";
 import { About } from "@/components/sections/about";
 import { CtaBanner } from "@/components/sections/cta-banner";
 import { CtaBannerBeach } from "@/components/sections/cta-banner-beach";
@@ -14,11 +11,6 @@ export default function Home() {
   return (
     <>
       <Hero />
-      <section id="servicios">
-        <ServicesIntro />
-      </section>
-      <PhotoBanner />
-      <BrandsStrip />
       <About />
       <CtaBanner />
       <CtaBannerBeach />
