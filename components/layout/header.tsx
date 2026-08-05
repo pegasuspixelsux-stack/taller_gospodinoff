@@ -20,14 +20,24 @@ export function Header() {
     setIsMenuOpen(false);
   }
 
+  // Solid once scrolled OR while the mobile menu is open (so the logo/icon
+  // stay legible against the opened panel). Transparent-with-white-text at
+  // rest, so the header can float directly over the full-bleed Hero photo.
+  const solid = isScrolled || isMenuOpen;
+
   return (
     <header
-      className={`sticky top-0 z-50 h-[var(--header-h)] border-b transition-colors duration-200 ${
-        isScrolled ? "border-line bg-paper/95 backdrop-blur" : "border-transparent bg-paper"
+      className={`fixed inset-x-0 top-0 z-50 h-[var(--header-h)] border-b transition-colors duration-200 ${
+        solid ? "border-line bg-paper/95 backdrop-blur" : "border-transparent bg-transparent"
       }`}
     >
       <div className="mx-auto flex h-full max-w-6xl items-center justify-between px-4 sm:px-6 lg:px-8">
-        <a href="#" className="font-display text-lg font-bold uppercase tracking-wide text-ink">
+        <a
+          href="#"
+          className={`font-display text-lg font-bold uppercase tracking-wide transition-colors ${
+            solid ? "text-ink" : "text-white"
+          }`}
+        >
           {BUSINESS.name}
         </a>
 
@@ -36,7 +46,9 @@ export function Header() {
             <a
               key={link.href}
               href={link.href}
-              className="text-sm font-medium text-ink/80 transition-colors hover:text-steel"
+              className={`text-sm font-medium transition-colors hover:text-steel ${
+                solid ? "text-ink/80" : "text-white/90"
+              }`}
             >
               {link.label}
             </a>
@@ -55,7 +67,9 @@ export function Header() {
           aria-expanded={isMenuOpen}
           aria-controls="mobile-nav"
           onClick={() => setIsMenuOpen((open) => !open)}
-          className="inline-flex h-10 w-10 items-center justify-center rounded-md text-ink lg:hidden"
+          className={`inline-flex h-10 w-10 items-center justify-center rounded-md transition-colors lg:hidden ${
+            solid ? "text-ink" : "text-white"
+          }`}
         >
           <span className="sr-only">{isMenuOpen ? "Cerrar menú" : "Abrir menú"}</span>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} className="h-6 w-6">
