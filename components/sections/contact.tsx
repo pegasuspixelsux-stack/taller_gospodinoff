@@ -1,9 +1,9 @@
 "use client";
 
 import { useMemo, useState, type ChangeEvent, type FormEvent } from "react";
+import Image from "next/image";
 import { BUSINESS } from "@/lib/business";
 import { SectionHeading } from "@/components/ui/section-heading";
-import { ImagePlaceholder } from "@/components/ui/image-placeholder";
 import { Button } from "@/components/ui/button";
 
 type FormValues = {
@@ -82,18 +82,25 @@ export function Contact() {
   }
 
   return (
-    <section id="contacto" className="bg-paper">
-      <div className="mx-auto grid max-w-[1440px] gap-10 px-4 py-16 sm:px-6 lg:grid-cols-2 lg:gap-16 lg:px-8 lg:py-24">
+    <section id="contacto" className="relative overflow-hidden bg-ink text-white">
+      <Image
+        src="/images/front.png"
+        alt="Fachada del local de Taller Gospodinoff"
+        fill
+        className="object-cover object-center"
+      />
+      <div className="absolute inset-0 z-10 bg-gradient-to-b from-ink/90 via-ink/80 to-ink/90" />
+      <div className="relative z-20 mx-auto grid max-w-[1440px] gap-10 px-4 py-16 sm:px-6 lg:grid-cols-2 lg:gap-16 lg:px-8 lg:py-24">
         <div className="flex flex-col gap-6">
           <SectionHeading
-            eyebrow="Contacto"
-            title="Escribinos o llamanos"
+            title="Consúltenos"
             description="Respondemos por teléfono, email o en el taller. Contanos qué necesita tu auto."
+            tone="light"
           />
 
           <form className="flex flex-col gap-4" noValidate onSubmit={handleSubmit}>
             <div className="flex flex-col gap-1">
-              <label htmlFor="contact-name" className="text-sm font-medium text-ink">
+              <label htmlFor="contact-name" className="text-sm font-medium text-white">
                 Nombre
               </label>
               <input
@@ -111,7 +118,7 @@ export function Contact() {
             </div>
 
             <div className="flex flex-col gap-1">
-              <label htmlFor="contact-email" className="text-sm font-medium text-ink">
+              <label htmlFor="contact-email" className="text-sm font-medium text-white">
                 Email
               </label>
               <input
@@ -129,8 +136,8 @@ export function Contact() {
             </div>
 
             <div className="flex flex-col gap-1">
-              <label htmlFor="contact-phone" className="text-sm font-medium text-ink">
-                Teléfono <span className="text-ink/40">(opcional)</span>
+              <label htmlFor="contact-phone" className="text-sm font-medium text-white">
+                Teléfono <span className="text-white/40">(opcional)</span>
               </label>
               <input
                 id="contact-phone"
@@ -143,7 +150,7 @@ export function Contact() {
             </div>
 
             <div className="flex flex-col gap-1">
-              <label htmlFor="contact-message" className="text-sm font-medium text-ink">
+              <label htmlFor="contact-message" className="text-sm font-medium text-white">
                 Mensaje
               </label>
               <textarea
@@ -168,31 +175,29 @@ export function Contact() {
             >
               Enviar mensaje
             </Button>
-            <p className="text-xs text-ink/50">
+            <p className="text-xs text-white/50">
               Se abrirá tu programa de email para enviar el mensaje a {BUSINESS.email}.
             </p>
           </form>
         </div>
 
         <div className="flex flex-col gap-6">
-          <ImagePlaceholder
-            label="Placeholder: mapa de ubicación"
-            aspectRatio="4/3"
-            className="rounded-2xl border-line bg-line/40 text-ink/40"
-          />
-          <div className="flex flex-col gap-2 text-sm text-ink/70">
-            <p className="font-semibold text-ink">{BUSINESS.name}</p>
+          <div className="overflow-hidden rounded-2xl border border-white/10">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6542.93675863642!2d-54.958289924257!3d-34.91978847425924!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95751bede7300865%3A0x74237e1813a49ea7!2sTaller%20de%20mec%C3%A1nica%20multimarcas%20.%3AGospodinoff%3A.!5e0!3m2!1ses!2suy!4v1785956594393!5m2!1ses!2suy"
+              width="100%"
+              height="100%"
+              style={{ border: 0 }}
+              className="aspect-[4/3] w-full"
+              allowFullScreen
+              loading="lazy"
+              referrerPolicy="strict-origin-when-cross-origin"
+              title="Ubicación de Taller Gospodinoff en el mapa"
+            />
+          </div>
+          <div className="flex flex-col gap-2 text-sm text-white/70">
+            <p className="font-semibold text-white">{BUSINESS.name}</p>
             <p>{BUSINESS.address}</p>
-            <p>
-              <a href={BUSINESS.phoneHref} className="text-steel hover:underline">
-                {BUSINESS.phone}
-              </a>
-            </p>
-            <p>
-              <a href={`mailto:${BUSINESS.email}`} className="text-steel hover:underline">
-                {BUSINESS.email}
-              </a>
-            </p>
           </div>
         </div>
       </div>
