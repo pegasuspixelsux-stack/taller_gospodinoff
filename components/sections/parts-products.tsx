@@ -4,13 +4,13 @@ import { ImagePlaceholder } from "@/components/ui/image-placeholder";
 export function PartsProducts() {
   return (
     <section className="bg-charcoal text-white">
-      <div className="mx-auto grid max-w-[1440px] gap-10 px-4 py-16 sm:px-6 lg:grid-cols-2 lg:items-center lg:gap-16 lg:px-8 lg:py-24">
+      <div className="grid gap-10 lg:grid-cols-2 lg:items-center lg:gap-16">
         <ImagePlaceholder
           label="Placeholder: productos BlueChem y repuestos originales"
           aspectRatio="4/3"
-          className="order-last rounded-2xl border-white/10 bg-white/5 text-white/40 lg:order-first"
+          className="order-last w-full border-white/10 bg-white/5 text-white/40 lg:order-first"
         />
-        <div className="flex flex-col gap-6">
+        <div className="flex flex-col gap-6 py-16 pr-4 pl-4 sm:pr-6 sm:pl-6 lg:py-24 lg:pl-8 lg:pr-[max(2rem,calc((100vw-1440px)/2))]">
           <SectionHeading
             eyebrow="Repuestos y productos"
             title="Piezas originales y tecnología alemana BlueChem"

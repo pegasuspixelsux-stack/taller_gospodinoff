@@ -5,8 +5,8 @@ import { ImagePlaceholder } from "@/components/ui/image-placeholder";
 
 export function ServicesIntro() {
   return (
-    <div className="grid gap-10 px-4 py-16 sm:px-6 lg:grid-cols-2 lg:items-center lg:gap-16 lg:px-0 lg:py-24">
-      <div className="flex flex-col gap-6">
+    <div className="grid gap-10 lg:grid-cols-2 lg:items-center lg:gap-16">
+      <div className="flex flex-col gap-6 py-16 pr-4 pl-4 sm:pr-6 sm:pl-6 lg:py-24 lg:pr-8 lg:pl-[max(2rem,calc((100vw-1440px)/2))]">
         <SectionHeading
           eyebrow="Nuestros servicios"
           title="Servicio oficial y especializado, para todas las marcas"
@@ -24,7 +24,7 @@ export function ServicesIntro() {
       <ImagePlaceholder
         label="Placeholder: mecánico trabajando"
         aspectRatio="4/3"
-        className="rounded-2xl border-line bg-line/40 text-ink/40"
+        className="w-full border-line bg-line/40 text-ink/40"
       />
     </div>
   );

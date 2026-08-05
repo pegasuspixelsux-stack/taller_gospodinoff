@@ -1,5 +1,8 @@
 import { Hero } from "@/components/sections/hero";
 import { QuickActions } from "@/components/sections/quick-actions";
+import { WorkshopHighlight } from "@/components/sections/workshop-highlight";
+import { TeamHighlight } from "@/components/sections/team-highlight";
+import { ProcessHighlight } from "@/components/sections/process-highlight";
 import { BrandsStrip } from "@/components/sections/brands-strip";
 import { ServicesIntro } from "@/components/sections/services-intro";
 import { ServicesGrid } from "@/components/sections/services-grid";
@@ -14,13 +17,16 @@ export default function Home() {
     <>
       <Hero />
       <QuickActions />
-      <BrandsStrip />
-      <section id="servicios" className="mx-auto max-w-[1440px]">
+      <WorkshopHighlight />
+      <TeamHighlight />
+      <ProcessHighlight />
+      <section id="servicios">
         <ServicesIntro />
         <ServicesGrid />
       </section>
       <PartsProducts />
       <QualityPolicy />
+      <BrandsStrip />
       <TrustStats />
       <About />
       <Contact />
