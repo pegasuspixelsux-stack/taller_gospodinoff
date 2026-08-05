@@ -15,12 +15,15 @@ export function Hero() {
       <div className="absolute inset-0 bg-gradient-to-b from-red-900 via-red-900/25 to-red-900/75" />
       <div className="relative z-10 mx-auto flex w-full max-w-[1440px] flex-col gap-6 px-4 py-24 sm:px-6 lg:px-8 lg:py-32">
         <h1 className="max-w-[1440px] font-display text-3xl font-bold uppercase leading-[1.05] sm:text-4xl lg:text-5xl">
-          Servicio multimarcas
+          Tecnología avanzada
           <br />
-          de confianza
+          y respaldo especializado
+          <br />
+          en Punta del Este.
         </h1>
         <p className="max-w-[1440px] text-base text-white/80 sm:text-lg">
-          {BUSINESS.statusLine.join(" · ")}
+          Servicio Oficial Citroën y Especialistas Multimarca en Punta del Este. Más de 25 años de
+          trayectoria manteniendo tu vehículo en óptimas condiciones.
         </p>
         <div className="flex flex-wrap gap-4">
           <Button href={BUSINESS.phoneHref} variant="primary">
