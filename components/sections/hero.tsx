@@ -13,13 +13,13 @@ export function Hero() {
         className="object-cover"
       />
       <div className="absolute inset-0 bg-gradient-to-b from-red-900 via-red-900/25 to-red-900/75" />
-      <div className="relative z-10 mx-auto flex max-w-[1440px] flex-col gap-6 px-4 py-24 sm:px-6 lg:px-8 lg:py-32">
-        <h1 className="max-w-3xl font-display text-3xl font-bold uppercase leading-[1.05] sm:text-4xl lg:text-5xl">
+      <div className="relative z-10 flex w-full max-w-[1440px] flex-col gap-6 px-4 py-24 sm:px-6 lg:px-8 lg:py-32">
+        <h1 className="max-w-[1440px] font-display text-3xl font-bold uppercase leading-[1.05] sm:text-4xl lg:text-5xl">
           Servicio multimarcas
           <br />
           de confianza
         </h1>
-        <p className="max-w-xl text-base text-white/80 sm:text-lg">
+        <p className="max-w-[1440px] text-base text-white/80 sm:text-lg">
           {BUSINESS.statusLine.join(" · ")}
         </p>
         <div className="flex flex-wrap gap-4">
