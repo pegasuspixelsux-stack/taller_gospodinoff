@@ -9,9 +9,9 @@ export function CtaBannerStore() {
         fill
         className="object-cover object-center"
       />
-      <div className="absolute inset-0 z-10 bg-gradient-to-r from-ink via-ink/70 to-transparent" />
+      <div className="absolute inset-0 z-10 bg-gradient-to-l from-ink via-ink/70 to-transparent" />
       <div className="relative z-20 mx-auto w-full max-w-[1440px] px-4 py-20 sm:px-6 lg:px-8 lg:py-28">
-        <div className="mr-auto flex max-w-xl flex-col gap-6 text-left">
+        <div className="ml-auto flex max-w-xl flex-col gap-6 text-right">
           <span className="text-sm font-semibold uppercase tracking-[0.2em] text-steel-tint">
             Hacia dónde vamos
           </span>
