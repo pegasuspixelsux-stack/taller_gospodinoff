@@ -4,7 +4,7 @@ import { ImagePlaceholder } from "@/components/ui/image-placeholder";
 export function PartsProducts() {
   return (
     <section className="bg-charcoal text-white">
-      <div className="grid gap-10 lg:grid-cols-2 lg:items-center lg:gap-16">
+      <div className="grid gap-10 lg:grid-cols-2 lg:items-center lg:gap-0">
         <ImagePlaceholder
           label="Placeholder: productos BlueChem y repuestos originales"
           aspectRatio="4/3"

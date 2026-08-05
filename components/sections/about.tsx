@@ -5,7 +5,7 @@ import { ImagePlaceholder } from "@/components/ui/image-placeholder";
 export function About() {
   return (
     <section id="nosotros">
-      <div className="grid gap-10 lg:grid-cols-2 lg:items-center lg:gap-16">
+      <div className="grid gap-10 lg:grid-cols-2 lg:items-center lg:gap-0">
         <ImagePlaceholder
           label="Placeholder: equipo del taller"
           aspectRatio="4/3"

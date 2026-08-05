@@ -15,7 +15,7 @@ const FEATURED_PRODUCTS = [
 
 export function ServicesIntro() {
   return (
-    <div className="grid gap-10 lg:grid-cols-2 lg:items-center lg:gap-16">
+    <div className="grid gap-10 lg:grid-cols-2 lg:items-center lg:gap-0">
       <div className="flex flex-col gap-8 py-16 pr-4 pl-4 sm:pr-6 sm:pl-6 lg:py-24 lg:pr-8 lg:pl-[max(2rem,calc((100vw-1440px)/2))]">
         <SectionHeading eyebrow="Qué ofrecemos" title="Nuestros Servicios y Productos" />
 

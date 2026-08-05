@@ -19,7 +19,7 @@ const QUALITY_PILLARS = [
 export function ProcessHighlight() {
   return (
     <section className="bg-paper">
-      <div className="grid gap-10 lg:grid-cols-2 lg:items-center lg:gap-16">
+      <div className="grid gap-10 lg:grid-cols-2 lg:items-center lg:gap-0">
         <div className="relative aspect-[4/3] w-full">
           <Image
             src="/images/parts.jpg"
