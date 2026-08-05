@@ -1,7 +1,6 @@
 import Image from "next/image";
 import { BUSINESS } from "@/lib/business";
 import { Button } from "@/components/ui/button";
-import { QuickActions } from "@/components/sections/quick-actions";
 
 export function Hero() {
   return (
@@ -29,7 +28,6 @@ export function Hero() {
           </Button>
         </div>
       </div>
-      <QuickActions />
     </section>
   );
 }
