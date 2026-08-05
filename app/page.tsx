@@ -5,7 +5,6 @@ import { ProcessHighlight } from "@/components/sections/process-highlight";
 import { BrandsStrip } from "@/components/sections/brands-strip";
 import { ServicesIntro } from "@/components/sections/services-intro";
 import { PhotoBanner } from "@/components/sections/photo-banner";
-import { PartsProducts } from "@/components/sections/parts-products";
 import { QualityPolicy } from "@/components/sections/quality-policy";
 import { About } from "@/components/sections/about";
 import { CtaBanner } from "@/components/sections/cta-banner";
@@ -24,7 +23,6 @@ export default function Home() {
         <ServicesIntro />
       </section>
       <PhotoBanner />
-      <PartsProducts />
       <QualityPolicy />
       <BrandsStrip />
       <About />
