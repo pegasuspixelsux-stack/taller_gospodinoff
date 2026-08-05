@@ -12,6 +12,7 @@ export const BUSINESS = {
     "Avda. Roosevelt pda. 20 casi Acuña de Figueroa, Punta del Este - Maldonado - Uruguay",
   phone: "42271626",
   phoneHref: "tel:+59842271626",
+  whatsappHref: "https://wa.me/59842271626",
   email: "mecanica@gospodinoff.com.uy",
 } as const;
 
