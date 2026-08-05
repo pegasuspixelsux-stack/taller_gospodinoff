@@ -20,24 +20,14 @@ export function Header() {
     setIsMenuOpen(false);
   }
 
-  // Solid once scrolled OR while the mobile menu is open (so the logo/icon
-  // stay legible against the opened panel). Transparent-with-white-text at
-  // rest, so the header can float directly over the full-bleed Hero photo.
-  const solid = isScrolled || isMenuOpen;
-
   return (
     <header
-      className={`fixed inset-x-0 top-0 z-50 h-[var(--header-h)] border-b transition-colors duration-200 ${
-        solid ? "border-line bg-white backdrop-blur" : "border-transparent bg-transparent"
+      className={`fixed inset-x-0 top-0 z-50 h-[var(--header-h)] border-b bg-white transition-colors duration-200 ${
+        isScrolled ? "border-line" : "border-transparent"
       }`}
     >
-      <div className="mx-auto flex h-full max-w-6xl items-center justify-between px-4 sm:px-6 lg:px-8">
-        <a
-          href="#"
-          className={`font-display text-lg font-bold uppercase tracking-wide transition-colors ${
-            solid ? "text-ink" : "text-white"
-          }`}
-        >
+      <div className="mx-auto flex h-full max-w-[1440px] items-center justify-between px-4 sm:px-6 lg:px-8">
+        <a href="#" className="font-display text-lg font-bold uppercase tracking-wide text-ink">
           {BUSINESS.name}
         </a>
 
@@ -46,9 +36,7 @@ export function Header() {
             <a
               key={link.href}
               href={link.href}
-              className={`text-sm font-medium transition-colors hover:text-steel ${
-                solid ? "text-ink/80" : "text-white/90"
-              }`}
+              className="text-sm font-medium text-ink/80 transition-colors hover:text-steel"
             >
               {link.label}
             </a>
@@ -67,9 +55,7 @@ export function Header() {
           aria-expanded={isMenuOpen}
           aria-controls="mobile-nav"
           onClick={() => setIsMenuOpen((open) => !open)}
-          className={`inline-flex h-10 w-10 items-center justify-center rounded-md transition-colors lg:hidden ${
-            solid ? "text-ink" : "text-white"
-          }`}
+          className="inline-flex h-10 w-10 items-center justify-center rounded-md text-ink lg:hidden"
         >
           <span className="sr-only">{isMenuOpen ? "Cerrar menú" : "Abrir menú"}</span>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} className="h-6 w-6">
