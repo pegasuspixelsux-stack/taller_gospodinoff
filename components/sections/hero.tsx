@@ -28,11 +28,6 @@ export function Hero() {
               Oficial Citroën y atención especializada para Renault y Nissan con repuestos originales
               y tecnología BlueChem.
             </p>
-            <p>
-              Visítenos en Avda. Roosevelt parada 20 o comuníquese al 42271626 para asegurar un
-              mantenimiento multimarca integral, diagnóstico preciso y cuidado experto para su
-              vehículo.
-            </p>
           </div>
           <div className="flex flex-wrap justify-end gap-4">
             <Button href={BUSINESS.phoneHref} variant="primary">
