@@ -6,7 +6,7 @@ const BRANDS = ["Citroën", "Renault", "Nissan"] as const;
 export function BrandsStrip() {
   return (
     <section className="border-b border-line bg-paper py-10">
-      <div className="mx-auto flex max-w-6xl flex-col items-center gap-6 px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto flex max-w-[1440px] flex-col items-center gap-6 px-4 sm:px-6 lg:px-8">
         <p className="text-center text-sm font-semibold uppercase tracking-[0.2em] text-ink/60">
           {BUSINESS.statusLine.join(" · ")}
         </p>

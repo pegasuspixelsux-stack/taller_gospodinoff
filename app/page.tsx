@@ -15,7 +15,7 @@ export default function Home() {
       <Hero />
       <QuickActions />
       <BrandsStrip />
-      <section id="servicios" className="mx-auto max-w-6xl">
+      <section id="servicios" className="mx-auto max-w-[1440px]">
         <ServicesIntro />
         <ServicesGrid />
       </section>

@@ -8,7 +8,7 @@ export function Footer() {
 
   return (
     <footer className="bg-ink text-white/80">
-      <div className="mx-auto grid max-w-6xl gap-10 px-4 py-16 sm:grid-cols-2 sm:px-6 lg:grid-cols-4 lg:px-8">
+      <div className="mx-auto grid max-w-[1440px] gap-10 px-4 py-16 sm:grid-cols-2 sm:px-6 lg:grid-cols-4 lg:px-8">
         <div className="flex flex-col gap-3">
           <p className="font-display text-lg font-bold uppercase text-white">{BUSINESS.name}</p>
           <p className="text-sm">{BUSINESS.statusLine.join(" · ")}</p>

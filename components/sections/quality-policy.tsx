@@ -20,7 +20,7 @@ const PILLARS = [
 
 export function QualityPolicy() {
   return (
-    <section className="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
+    <section className="mx-auto max-w-[1440px] px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
       <SectionHeading
         eyebrow="Compromiso"
         title="Misión, visión y política de calidad"

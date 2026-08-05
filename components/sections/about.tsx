@@ -4,7 +4,7 @@ import { ImagePlaceholder } from "@/components/ui/image-placeholder";
 
 export function About() {
   return (
-    <section id="nosotros" className="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
+    <section id="nosotros" className="mx-auto max-w-[1440px] px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
       <div className="grid gap-10 lg:grid-cols-2 lg:items-center lg:gap-16">
         <ImagePlaceholder
           label="Placeholder: equipo del taller"
