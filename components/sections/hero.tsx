@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button";
 
 export function Hero() {
   return (
-    <section className="relative flex min-h-[90vh] items-center overflow-hidden bg-ink text-white">
+    <section className="relative flex min-h-[90vh] items-start overflow-hidden bg-ink text-white">
       <Image
         src="/images/hero-fachada.png"
         alt="Fachada del taller Gospodinoff, mecánica integral multimarcas"
@@ -14,7 +14,7 @@ export function Hero() {
       />
       <div className="absolute inset-0 bg-gradient-to-b from-red-900 via-red-900/25 to-red-900/75" />
       <div className="relative z-10 mx-auto flex max-w-[1440px] flex-col gap-6 px-4 py-24 sm:px-6 lg:px-8 lg:py-32">
-        <h1 className="ml-auto max-w-3xl text-right font-display text-3xl font-bold uppercase leading-[1.05] sm:text-4xl lg:text-5xl">
+        <h1 className="max-w-3xl font-display text-3xl font-bold uppercase leading-[1.05] sm:text-4xl lg:text-5xl">
           Servicio multimarcas
           <br />
           de confianza
@@ -25,9 +25,6 @@ export function Hero() {
         <div className="flex flex-wrap gap-4">
           <Button href={BUSINESS.phoneHref} variant="primary">
             Consúltenos
-          </Button>
-          <Button href="#servicios" variant="outline-light">
-            Ver servicios
           </Button>
         </div>
       </div>
