@@ -2,8 +2,8 @@ import { QUICK_ACTIONS } from "@/lib/business";
 
 export function QuickActions() {
   return (
-    <div className="sticky top-[var(--header-h)] z-30 hidden lg:block">
-      <section className="bg-charcoal text-white shadow-xl">
+    <div className="sticky bottom-0 z-20 hidden lg:block">
+      <section className="bg-charcoal/90 text-white shadow-xl">
         <div className="mx-auto grid max-w-[1440px] divide-y divide-white/10 sm:grid-cols-3 sm:divide-x sm:divide-y-0">
           {QUICK_ACTIONS.map((action) => (
             <a
