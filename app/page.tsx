@@ -10,8 +10,8 @@ export default function Home() {
   return (
     <>
       <Hero />
-      <CtaBanner />
       <CtaBannerBeach />
+      <CtaBanner />
       <CtaBannerParts />
       <CtaBannerShop />
       <CtaBannerStore />
