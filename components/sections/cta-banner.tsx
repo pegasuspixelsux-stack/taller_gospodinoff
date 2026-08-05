@@ -26,9 +26,6 @@ export function CtaBanner() {
       <div className="absolute inset-0 z-10 bg-gradient-to-r from-ink via-ink/70 to-transparent" />
       <div className="relative z-20 mx-auto w-full max-w-[1440px] px-4 py-20 sm:px-6 lg:px-8 lg:py-28">
         <div className="mr-auto flex max-w-xl flex-col gap-6 text-left">
-          <span className="text-sm font-semibold uppercase tracking-[0.2em] text-steel-tint">
-            Qué ofrecemos
-          </span>
           <h2 className="font-display text-3xl font-black uppercase leading-[1.05] sm:text-4xl">
             Nuestros Servicios y Productos
           </h2>
