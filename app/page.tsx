@@ -1,5 +1,4 @@
 import { Hero } from "@/components/sections/hero";
-import { QuickActions } from "@/components/sections/quick-actions";
 import { WorkshopHighlight } from "@/components/sections/workshop-highlight";
 import { TeamHighlight } from "@/components/sections/team-highlight";
 import { ProcessHighlight } from "@/components/sections/process-highlight";
@@ -16,7 +15,6 @@ export default function Home() {
   return (
     <>
       <Hero />
-      <QuickActions />
       <WorkshopHighlight />
       <TeamHighlight />
       <ProcessHighlight />
