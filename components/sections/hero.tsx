@@ -21,7 +21,7 @@ export function Hero() {
           <br />
           en Punta del Este.
         </h1>
-        <div className="flex max-w-2xl flex-col gap-4 text-sm text-white/80 sm:text-base">
+        <div className="flex max-w-2xl flex-col gap-4 text-xs text-white/80 sm:text-sm">
           <p>
             Con más de 25 años de trayectoria en Punta del Este, Taller Gospodinoff ofrece Servicio
             Oficial Citroën y atención especializada para Renault y Nissan con repuestos originales y
